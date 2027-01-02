@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-31 23:20">
+<yml_catalog date="2027-01-01 23:20">
 <shop>
 <url>https://geminisport.ua/</url>
 <name>Gemini Sport</name>
@@ -17729,14 +17729,13 @@
 <param name="Матеріал">пластмаса + тканина</param>
 <param name="Країна виробник">Китай</param>
 <param name="Ширина">40 см</param></offer>
-<offer id="G10592294" available="true" in_stock="true" selling_type="r">
+<offer id="G10592294" available="false" in_stock="false" selling_type="r">
 <name>Килимок масажний аплікатор Кузнєцова Acupressure65см 40см Синій YG2891  Чорний         </name>
 <vendorCode>YG2891</vendorCode>
 <url>https://geminisport.ua/kylymky-dlya-fitnesu/kylymok-masazhnyj-aplikator-kuznyecova-acupressure65sm-40sm-synij-yg2891</url>
 <currencyId>UAH</currencyId>
 <categoryId>292</categoryId>
 <price>829</price>
-<oldprice>1037</oldprice>
 <picture>https://geminisport.ua/image/catalog/Roller/BallMassage/Matmassage/YG2890/3770577462_w640_h640_akupunkturnyj-massazhnyj-kovrik.jpg</picture>
 <picture>https://geminisport.ua/image/catalog/Roller/BallMassage/Matmassage/YG2890/3770577463_w640_h640_akupunkturnyj-massazhnyj-kovrik.jpg</picture>
 <picture>https://geminisport.ua/image/catalog/Roller/BallMassage/Matmassage/YG2890/3770577469_w640_h640_akupunkturnyj-massazhnyj-kovrik.jpg</picture>
@@ -17749,7 +17748,7 @@
 <vendor>Без бренду</vendor>
 <description>
 &lt;p segoe="" style="margin-bottom: 0.75em; padding: 0px; border: 0px; color: rgb(1, 1, 27); font-family: system-ui, -apple-system, " ui=""&gt;На перший погляд, килимок унизаний голками виглядає не дуже привабливо. Але варто тільки лягти на нього, розслабитись, і ви вже нізащо не захочете його покинути.&lt;/p&gt;  &lt;p segoe="" style="margin-bottom: 0.75em; padding: 0px; border: 0px; color: rgb(1, 1, 27); font-family: system-ui, -apple-system, " ui=""&gt;Килимок масажно-акупунктурний &lt;span style="margin: 0px; padding: 0px; border: 0px; font-weight: 700;"&gt;ProSource Acupressure Mat and Pillow Set&lt;/span&gt; з подушкою - простий, перевірений, безпечний засіб для зняття підвищеного м'язового тонусу та усунення болів у спині та шиї. Крім того, щоденне проведення сеансів акупунктурного масажу допомагає покращити кровообіг та лімфоток, усуває головний біль та мігрені, зміцнює імунітет. Килимок і подушка вкриті тисячами голок, щоб впливати на рефлексогенні зони для зняття напруженості та втоми, відновлення всього тіла, покращення настрою та надання організму енергії та життєвих сил.&lt;/p&gt;  &lt;ul segoe="" style="margin: 8px 0px; padding: 0px 20px; border: 0px; list-style: outside none none; color: rgb(1, 1, 27); font-family: system-ui, -apple-system, " ui=""&gt; &lt;li style="margin: 0px; padding: 0px; border: 0px;"&gt;Набір включає килимок та подушку для шиї та стоп&lt;/li&gt; &lt;li style="margin: 0px; padding: 0px; border: 0px;"&gt;Майже 8000 акупунктурних точок (килимок - 6210 голок, подушка - 1782 голок)&lt;/li&gt; &lt;li style="margin: 0px; padding: 0px; border: 0px;"&gt;Стимулює кровообіг та відновлення м'язів, вивільняє ендорфіни, підвищує еластичність, пружність шкіри.&lt;/li&gt; &lt;li style="margin: 0px; padding: 0px; border: 0px;"&gt;Сприяє відпочинку та розслабленню&lt;/li&gt; &lt;/ul&gt;  &lt;p segoe="" style="margin-bottom: 0.75em; padding: 0px; border: 0px; color: rgb(1, 1, 27); font-family: system-ui, -apple-system, " ui=""&gt; &lt;/p&gt;  &lt;p segoe="" style="margin-bottom: 0.75em; padding: 0px; border: 0px; color: rgb(1, 1, 27); font-family: system-ui, -apple-system, " ui=""&gt; &lt;span style="margin: 0px; padding: 0px; border: 0px; font-weight: 700;"&gt;Рекомендації щодо догляду&lt;/span&gt; : щоб продовжити термін служби килимка та подушки та зберегти свіжість, зберігайте їх у прохолодному сухому місці. Перед пранням потрібно витягти поролон і акуратно вручну випрати бавовняне покриття. Не використовуйте прання та сушіння, оскільки це може пошкодити голки та тканину. Сушіть без віджиму.&lt;/p&gt;</description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>0</quantity_in_stock>
 <param name="Вид">Килимок масажний</param>
 <param name="Довжина">65 см</param>
 <param name="Комплектація">килимок, подушка валик, чохол</param>
@@ -43899,7 +43898,7 @@
 <vendor>Китай</vendor>
 <description>
 &lt;p segoe="" style="margin-bottom: 10px; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, " ui=""&gt;Являє собою рукавицю з різними поверхнями, на одній з яких вбудовано 7 металевих кульок для більш глибокого масажу.&lt;/p&gt;  &lt;ul segoe="" style="padding: 0px; margin-right: 0px; margin-bottom: 10px; margin-left: 25px; color: rgb(0, 0, 0); font-family: -apple-system, BlinkMacSystemFont, " ui=""&gt; &lt;li style="line-height: 20px;"&gt;Два задоволення в одному: м'який поверхневий пілінг та антицелюлітний масаж.&lt;/li&gt; &lt;li style="line-height: 20px;"&gt; &lt;strong&gt;Розмір:&lt;/strong&gt; 16 х 10 см.&lt;/li&gt; &lt;li style="line-height: 20px;"&gt; &lt;strong&gt;Колір:&lt;/strong&gt; рожевий, бірюзовий, фіолетовий&lt;/li&gt; &lt;li style="line-height: 20px;"&gt; &lt;strong&gt;Вага:&lt;/strong&gt; 235 гр.&lt;/li&gt; &lt;/ul&gt;</description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Вид">Двосторонній</param>
 <param name="Вага">235 г</param>
 <param name="Довжина">16см</param>
@@ -75227,7 +75226,7 @@
 <vendor>Sibote</vendor>
 <description>
 &lt;p&gt; &lt;strong&gt;Розмір&lt;/strong&gt; : L&lt;br /&gt; &lt;strong&gt;Матеріал&lt;/strong&gt; : поліамід, спандекс&lt;br /&gt; &lt;strong&gt;Колір&lt;/strong&gt; : сірий-салатовий&lt;br /&gt; &lt;strong&gt;Призначення&lt;/strong&gt; : для захисту колін під час тренувань&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Призначення&lt;/strong&gt; &lt;br /&gt; Наколінник бандаж з фіксуючим ременем ST-2502 є передовим рішенням для забезпечення надійної підтримки та захисту колінного суглоба під час фізичних навантажень.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Опис&lt;/strong&gt; &lt;br /&gt; Виготовлений із високоякісних еластичних матеріалів, наколінник SP-Sport забезпечує виняткову підтримку та стабільність колінного суглоба. Його інноваційна конструкція фіксує суглоб в оптимальній анатомічно правильній позиції. Фіксуючий ремінь ST-2502 додатково посилює підтримку, дозволяючи користувачеві регулювати рівень компресії в залежності від індивідуальних запитів.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Переваги:&lt;/strong&gt; &lt;/p&gt;  &lt;ul&gt; &lt;li&gt;Ефективна підтримка.&lt;/li&gt; &lt;li&gt;анатомічна адаптація.&lt;/li&gt; &lt;li&gt;Дихальні матеріали.&lt;/li&gt; &lt;li&gt;Довговічність.&lt;/li&gt; &lt;li&gt;Зручність носіння.&lt;/li&gt; &lt;/ul&gt;  &lt;p&gt; &lt;/p&gt;</description>
-<quantity_in_stock>44</quantity_in_stock>
+<quantity_in_stock>43</quantity_in_stock>
 <param name="Вид">Наколенники</param>
 <param name="Комплектація">1 шт.</param>
 <param name="Матеріал">Поліамід, спандекс</param>
@@ -139311,7 +139310,7 @@
 <vendor>Без бренду</vendor>
 <description>
 &lt;p&gt; &lt;strong&gt;Матеріал&lt;/strong&gt; : полівінілхлорид (PVC).&lt;br /&gt; &lt;strong&gt;Розмір&lt;/strong&gt; : 39х29 см.&lt;br /&gt; &lt;strong&gt;Особливості&lt;/strong&gt; : ортопедичний.&lt;br /&gt; &lt;strong&gt;Колір&lt;/strong&gt; : в асортименті.&lt;br /&gt; &lt;strong&gt;Призначення&lt;/strong&gt; : для запобігання плоскостопості, поліпшення кровообігу.&lt;/p&gt;  &lt;p&gt;Килимок-пазл ортопедичний масажний магнітний YG-4785 – виріб, який має не тільки механічну дію, але й магнітну, а отже, стимулює імунітет, прискорює обмін речовин. Крім того, на килимок вже нанесено малюнок стопи з неоднаковими за величиною опуклостями. По краях проходять дві смуги з різновеликими масажними елементами.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Призначення&lt;/strong&gt; &lt;br /&gt; Біч сучасного людства – плоскостопість, що розвивається від того, що ми ходимо переважно по рівних поверхнях. Ортопедичні килимки створюють "потрібні нерівності" і тіло потрапляє в природне середовище, в якому формувалася стопа. Вони дуже корисні для стимуляції лімфо- та кровотоку. Допомагають зміцнити гомілковостоп і зробити ходу легшою, позбутися болю, викликаного мозолями.&lt;/p&gt;  &lt;p&gt;Ортопедичний масаж дозволяє зняти набряки, сприяє профілактиці варикозу, артрозу та артриту. Займатися на ньому можна чоловікам та жінкам будь-якого віку.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Опис&lt;/strong&gt; &lt;br /&gt; Відмінна риса цієї моделі - сегментоване покриття. Тобто малюнок на поверхні неоднорідний, а значить, на стопи виявляється різна дія, що підвищує ефективність занять. Він виконаний з гуми, малюнок елементів має контур стопи, в область п'яти інтегровані магніти, які мають додатковий оздоровчий ефект. Більші виступи створюють враження ходьби галькою, дрібні горбики активно стимулюють стопу і сприяють м'язовому розслабленню. Яскравий життєрадісний колір виробу додатково подарує естетичну насолоду.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Використання&lt;/strong&gt; &lt;br /&gt; Заняття на килимку повинні бути регулярними, краще щоденними, і в жодному разі не доставляти дискомфорту. Починайте тренування з трьох хвилин та доведіть до 15-30 хвилин. По килимку рекомендується ходити і стояти, ходити на внутрішній та зовнішній стороні стопи, на шкарпетках та п'ятах, виконувати перекати.&lt;/p&gt;  &lt;p&gt; &lt;strong&gt;Переваги:&lt;/strong&gt; &lt;/p&gt;  &lt;ul&gt; &lt;li&gt;Різний рельєф на поверхні килимка посилює ефект від масажу.&lt;/li&gt; &lt;li&gt;Килимок допомагає позбутися набряків і болю в ногах, зміцнити гомілковостоп.&lt;/li&gt; &lt;li&gt;За килимком просто доглядати.&lt;/li&gt; &lt;/ul&gt;</description>
-<quantity_in_stock>84</quantity_in_stock>
+<quantity_in_stock>83</quantity_in_stock>
 <param name="Вид">Килимок масажний</param>
 <param name="Довжина">39 см</param>
 <param name="Матеріал">Полівінілхлорид (PVC)</param>
@@ -143847,7 +143846,7 @@
 <vendor>Китай</vendor>
 <description>
 &lt;p&gt; &lt;strong data-end="1513" data-start="1503"&gt;Бренд:&lt;/strong&gt; Gemini Sport&lt;br /&gt; &lt;strong data-end="1297" data-start="1289"&gt;Вага:&lt;/strong&gt; 2.0 кг&lt;br /&gt; &lt;strong data-end="1317" data-start="1309"&gt;Тип:&lt;/strong&gt; однопредметна гантель&lt;br /&gt; &lt;strong data-end="1358" data-start="1345"&gt;Матеріал:&lt;/strong&gt; сталь&lt;br /&gt; &lt;strong data-end="1400" data-start="1387"&gt;Покриття:&lt;/strong&gt; вініл (антиковзне, захисне)&lt;br /&gt; &lt;strong data-end="1448" data-start="1438"&gt;Форма:&lt;/strong&gt; шестигранна (анти-рол)&lt;br /&gt; &lt;strong data-end="1487" data-start="1478"&gt;Колір:&lt;/strong&gt; в асортименті&lt;br /&gt; &lt;strong data-end="1546" data-start="1531"&gt;Призначення:&lt;/strong&gt; аеробіка, фітнес, силові навантаження, функціональні тренування, зміцнення м'язів&lt;/p&gt;  &lt;p data-end="573" data-start="232"&gt;Гантель &lt;strong&gt; Gemini Sport &lt;/strong&gt; вагою &lt;strong data-end="269" data-start="261"&gt;2 кг&lt;/strong&gt; - універсальний спортивний інвентар для ефективних домашніх та професійних тренувань. Модель має яскраве синє вінілове покриття, яке забезпечує комфортний, м'який та надійний хват. Шестигранна форма запобігає скочуванням і робить гантель безпечною та стійкою на будь-якій поверхні.&lt;/p&gt;  &lt;p data-end="736" data-start="575"&gt;Вага в 2 кг ідеально підходить як для початківців, так і для тих, хто хоче ускладнити звичні вправи, збільшити тонус м'язів та розвинути силу верхньої частини тіла.&lt;/p&gt;  &lt;p data-end="1098" data-start="775"&gt;Гантель Gemini Sport 2 кг призначена для силових та функціональних тренувань, аеробіки, домашніх фітнес-комплексів та вправ на зміцнення м'язів. Вага 2 кг забезпечує оптимальний опір, дозволяючи ефективно опрацьовувати руки, плечі, спину та груди, а також додавати навантаження до вправ для ніг та корпусу.&lt;/p&gt;  &lt;p data-end="1380" data-start="1100"&gt;Вінілове покриття захищає руки від ковзання та робить тренування комфортними навіть при тривалому використанні. Завдяки шестигранній формі гантель можна безпечно ставити на підлогу, не побоюючись її руху. Підходить для тренувань вдома, у спортзалі, студіях та групових заняттях.&lt;/p&gt;  &lt;p class="MsoNormal"&gt; &lt;span lang="RU" style="mso-ansi-language:RU"&gt;   &lt;/span&gt; &lt;/p&gt;</description>
-<quantity_in_stock>105</quantity_in_stock>
+<quantity_in_stock>104</quantity_in_stock>
 <param name="Бренд">Gemini Sport</param>
 <param name="Вид">Гантелі</param>
 <param name="Вага">2.0кг</param>
